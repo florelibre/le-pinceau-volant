@@ -4,7 +4,7 @@ date: 2026-12-03T08:37:00
 description: Concept inédit
 ---
 
-# Vendredi 15 janvier de 18h à 19h30
+# Vendredi 15 janvier de 15h à 16h30
 
 Le Pinceau Volant et Pleine Voix.ese rassemblent pour proposer un événement inédit : peinture libre en bain sonore.
 
@@ -26,4 +26,4 @@ Cet atelier est ouvert à toutes et tous, ados et adultes. Aucun prérequis n’
 
 Toutes les informations sur : [Pleine Voix.e](https://linktr.ee/pleinevoix.e) et  [https://lepinceauvolant.fr/](https://lepinceauvolant.fr/)
 
-![](/images/Delphine%20peinture%20verte.2.png)
+![](/images/Delphine%20peinture%20verte.2.png)![](/images/Photo%20instruments%20Claire.jpeg)
